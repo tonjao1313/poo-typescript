@@ -1,0 +1,34 @@
+import { TecnicoAdministrativo } from "./tecnicoAdministrativo";
+
+class Bibliotecario extends TecnicoAdministrativo {
+  private _crb: number;
+
+  constructor(
+    nome: string,
+    sobrenome: string,
+    sexo: string,
+    CPF: string,
+    brasileiro: boolean,
+    idade: number,
+    endereco: any[],
+    crb: number
+  ) {
+    super(nome, sobrenome, sexo, CPF, brasileiro, idade, endereco);
+    this._crb = crb;
+    this.matricula = this.gerarMatricula();
+  }
+
+  get crb(): number {
+    return this._crb;
+  }
+
+  set crb(crb: number) {
+    this._crb = crb;
+  }
+
+  gerarMatricula(): number {
+    return Math.floor(Math.random() * (9999 - 1000 + 1) + 1000);
+  }
+}
+
+export{Bibliotecario}
