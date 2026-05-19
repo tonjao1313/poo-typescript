@@ -18,7 +18,6 @@ class Professor extends Pessoa implements Projeto {
     get campus(): Campus {
         return this._campus;
     }
-
     set campus(campus: Campus) {
         this._campus = campus;
     }
@@ -31,6 +30,8 @@ class Professor extends Pessoa implements Projeto {
         this.salario = salario;
         this._campus = this.campus;
     }
+
+    //SUBMISSÃO DE PROJETO E PESQUISA//
     submeterProjetoPesquisa(): void {
         console.log("Isso é uma submissão de projeto de pesquisa de professor.");
     }
@@ -38,6 +39,7 @@ class Professor extends Pessoa implements Projeto {
         console.log("Isso é uma submissão de projeto de extensão de professor.");
     }
 
+    //MÉTODO GERAR MATRÍCULA (8 DÍGITOS RANDOM)//
     gerarMatricula(): number {
         return Math.floor(Math.random() * (99999999 - 10000000 + 1) + 10000000);
     }

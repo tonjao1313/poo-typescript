@@ -4,7 +4,6 @@ import { CursoSubsequente } from "./curso/curso-subsequente";
 import { Aluno, SituacaoAluno } from "./aluno/aluno";
 import { Professor } from "./professor/professor";
 import { Campus } from "./campus/campus";
-import { TecnicoAdministrativo } from "./tecnico-administrativo/tecnico-administrativo";
 import { Bibliotecario } from "./tecnico-administrativo/bibliotecario";
 import { Psicologo } from "./tecnico-administrativo/psicologo";
 import { Pessoa } from "./pessoa/pessoa";
@@ -123,7 +122,10 @@ console.log( "Alunos: "+
   )
 );
 console.log(" Número de Matrícula de João Alves: "+ aluno1.matricula);
+aluno1.submeterProjetoPesquisa();
 console.log(" Número de Matrícula de Julia Rabelo: "+ aluno2.matricula);
+aluno2.submeterProjetoExtensao();
+
 
 console.log("\n --------------------//--------//-----------------------\n");
 
@@ -133,6 +135,8 @@ console.log("Professores: "+
   )
 );
 console.log("Número de Matrícula de Carlos Brandão: "+ professor1.matricula);
+professor1.submeterProjetoPesquisa();
+professor1.submeterProjetoExtensao();
 
 console.log("\n --------------------//--------//-----------------------\n");
 

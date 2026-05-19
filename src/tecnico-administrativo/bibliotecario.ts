@@ -2,8 +2,11 @@ import { Endereco } from "../endereco/endereco";
 import { TecnicoAdministrativo } from "./tecnico-administrativo";
 
 class Bibliotecario extends TecnicoAdministrativo {
+
+  //ATRIBUTOS DE INSTÂNCIA//
   private _crb: number;
 
+  //CONSTRUTOR//
   constructor(
     nome: string,
     sobrenome: string,
@@ -19,6 +22,7 @@ class Bibliotecario extends TecnicoAdministrativo {
     this.matricula = this.gerarMatricula();
   }
 
+  //GETTERS E SETTERS
   get crb(): number {
     return this._crb;
   }
@@ -27,6 +31,7 @@ class Bibliotecario extends TecnicoAdministrativo {
     this._crb = crb;
   }
 
+  //MÉTODO GERAR MATRÍCULA (4 DÍGITOS RANDOM)//
   gerarMatricula(): number {
     return Math.floor(Math.random() * (9999 - 1000 + 1) + 1000);
   }
