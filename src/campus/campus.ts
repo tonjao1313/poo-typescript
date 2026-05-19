@@ -2,7 +2,7 @@ import { Endereco } from "../endereco/endereco";
 import { Aluno } from "../aluno/aluno";
 import { Professor } from "../professor/professor";
 import { Curso } from "../curso/curso";
-import { TecnicoAdministrativo } from "../tecnico-administrativo/tecnicoAdministrativo";
+import { TecnicoAdministrativo } from "../tecnico-administrativo/tecnico-administrativo";
 
 
 

@@ -1,12 +1,13 @@
 import { Endereco } from "./endereco/endereco";
-import { CursoIntegrado } from "./curso/cursoIntegrado";
-import { CursoSubsequente } from "./curso/cursoSubsequente";
+import { CursoIntegrado } from "./curso/curso-integrado";
+import { CursoSubsequente } from "./curso/curso-subsequente";
 import { Aluno, SituacaoAluno } from "./aluno/aluno";
 import { Professor } from "./professor/professor";
 import { Campus } from "./campus/campus";
-import { TecnicoAdministrativo } from "./tecnico-administrativo/tecnicoAdministrativo";
+import { TecnicoAdministrativo } from "./tecnico-administrativo/tecnico-administrativo";
 import { Bibliotecario } from "./tecnico-administrativo/bibliotecario";
 import { Psicologo } from "./tecnico-administrativo/psicologo";
+import { Pessoa } from "./pessoa/pessoa";
 
 // ENDEREÇO
 const enderecoCampus = new Endereco(
@@ -121,8 +122,8 @@ console.log( "Alunos: "+
     aluno => aluno.exibirNomeCompleto()
   )
 );
-console.log(" Número de Matrícula de João Alves: "+ aluno1.gerarMatricula());
-console.log(" Número de Matrícula de Julia Rabelo: "+ aluno2.gerarMatricula());
+console.log(" Número de Matrícula de João Alves: "+ aluno1.matricula);
+console.log(" Número de Matrícula de Julia Rabelo: "+ aluno2.matricula);
 
 console.log("\n --------------------//--------//-----------------------\n");
 
@@ -131,15 +132,16 @@ console.log("Professores: "+
     professor => professor.exibirNomeCompleto()
   )
 );
-console.log("Número de Matrícula de Carlos Brandão: "+ professor1.gerarMatricula());
+console.log("Número de Matrícula de Carlos Brandão: "+ professor1.matricula);
 
 console.log("\n --------------------//--------//-----------------------\n");
 
 console.log("Bibliotecário: "+ bibliotecario01.exibirNomeCompleto());
-console.log("Número de Matrícula de Givaldo Santana: "+ bibliotecario01.gerarMatricula());
+console.log("Número de Matrícula de Givaldo Santana: "+ bibliotecario01.matricula);
 
 console.log("\n Psicólogo: "+ psicologo01.exibirNomeCompleto());
-console.log("Número de Matrícula de Erundina Souza: "+ psicologo01.gerarMatricula());
+console.log("Número de Matrícula de Erundina Souza: "+ psicologo01.matricula);
 
 console.log("--------------------//--------//-----------------------");
 console.log(campusLagarto.quantidadeAlunos);
+console.log(Pessoa.getQuantidadePessoas());

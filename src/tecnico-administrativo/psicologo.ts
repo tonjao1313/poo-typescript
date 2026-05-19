@@ -1,5 +1,5 @@
 import { Endereco } from "../endereco/endereco";
-import { TecnicoAdministrativo } from "./tecnicoAdministrativo";
+import { TecnicoAdministrativo } from "./tecnico-administrativo";
 class Psicologo extends TecnicoAdministrativo {
   private _crp: number;
 

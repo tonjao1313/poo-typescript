@@ -1,4 +1,5 @@
-import { TecnicoAdministrativo } from "./tecnicoAdministrativo";
+import { Endereco } from "../endereco/endereco";
+import { TecnicoAdministrativo } from "./tecnico-administrativo";
 
 class Bibliotecario extends TecnicoAdministrativo {
   private _crb: number;
@@ -10,7 +11,7 @@ class Bibliotecario extends TecnicoAdministrativo {
     CPF: string,
     brasileiro: boolean,
     idade: number,
-    endereco: any[],
+    endereco: Endereco[],
     crb: number
   ) {
     super(nome, sobrenome, sexo, CPF, brasileiro, idade, endereco);
